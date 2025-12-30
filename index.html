@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/css/style.css">
+    <link rel="stylesheet" href="/src/css/alert.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Hamburgueria do Dev</title>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">🍔 DevBurger</a>
+        <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+        <nav id="main-nav">
+            <a href="#">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#about">Sobre</a>
+            <a href="#contato">Contato</a>
+            <!-- CTA dentro do menu para mobile -->
+            <a href="#cardapio" class="btn mobile-cta">Peça Agora</a>
+        </nav>
+        <a href="#cardapio" class="btn">Peça Agora</a>
+    </header>
+
+    <section id="home" class="hero-wrapper">
+        <article class="hero">
+            <div>
+                <h1>O Melhor Hamburguer da Cidade</h1>
+                <p>Ingredientes frescos, receitas especiais e entrega rápida. Peça agora e receba em até 40 minutos!</p>
+                <nav class="hero-buttons">
+                    <a id="#cardapio" class="btn">Ver cardápio</a>
+                    <a href="https://wa.me/5511999999999" class="btn btn-outline">📲 WhatsApp</a>
+                </nav>
+                <ul class="hero-stats">
+                    <li>
+                        <strong>+500</strong>
+                        Cliente felizes
+                    </li>
+                    <li>
+                        <strong>4.9</strong>
+                        Avaliação ⭐
+                    </li>
+                    <li>
+                        <strong>40min</strong>
+                        Ou seu dinheiro de volta
+                    </li>
+
+                </ul>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1632203171982-cc0df6e9ceb4?q=80&w=828&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Hamburguer">
+        </article>
+    </section>
+    <section id="cardapio" class="cardapio">
+        <h2>Nosso cardapio</h2>
+        <p>Escolha seu favorito e faça seu pedido pelo Whatsapp</p>
+
+        <ul class="menu-grid">
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1550317138-10000687a72b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGhhbWJ1cmd1ZXJ8ZW58MHx8MHx8fDA%3D"
+                    alt="Hamburguer Clássico">
+                <span class="badge">Mais Vendido</span>
+                <h3>Burguer Clássico</h3>
+                <p>Pão Gourmet, 180g Carne bovina, queijo cheddar, alface, tomate e molho especial.</p>
+                <strong>R$ 28,90</strong>
+                <a href="https://wa.me/55.11999999?text=Olá! Gostaria de Pedir" class="btn">Pedir Agora</a>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fGhhbWJ1cmd1ZXJ8ZW58MHx8MHx8fDA%3D"
+                    alt="Hamburguer Clássico" alt="Burger Bacon">
+                <h3>Burger Bacon</h3>
+                <p>Pão brioche, 180g de carne, bacon crocante, queijo, cebola caramelizada</p>
+                <strong>R$ 34,90</strong>
+                <a href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Burger Bacon" class="btn">Pedir</a>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=400&h=300&fit=crop"
+                    alt="Burger Duplo">
+                <span class="badge hot">Novidade</span>
+                <h3>Burger Duplo</h3>
+                <p>Pão brioche, 2x 180g de carne, dobro de queijo, bacon e molho barbecue</p>
+                <strong>R$ 42,90</strong>
+                <a href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Burger Duplo" class="btn">Pedir</a>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&h=300&fit=crop"
+                    alt="Burger Veggie">
+                <h3>Burger Veggie</h3>
+                <p>Pão integral, hambúrguer de grão de bico, queijo, rúcula e maionese verde</p>
+                <strong>R$ 32,90</strong>
+                <a href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Burger Veggie" class="btn">Pedir</a>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=400&h=300&fit=crop"
+                    alt="Batata Frita">
+                <h3>Batata Frita</h3>
+                <p>Porção generosa de batatas fritas crocantes com sal e temperos especiais</p>
+                <strong>R$ 18,90</strong>
+                <a href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir uma Batata Frita" class="btn">Pedir</a>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1611928237590-087afc90c6fd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bWlsayUyMHNoYWtlfGVufDB8fDB8fHww"
+                    alt="Milk Shake">
+                <span class="badge">Mais Pedido</span>
+                <h3>Milk Shake</h3>
+                <p>Milk shake cremoso nos sabores chocolate, morango ou ovomaltine (400ml)</p>
+                <strong>R$ 16,90</strong>
+                <a href="https://wa.me/5511999999999?text=Olá! Gostaria de pedir um Milk Shake" class="btn">Pedir</a>
+            </li>
+        </ul>
+    </section>
+
+    <section class="sobre" id="about">
+        <img src="https://images.unsplash.com/photo-1561701633-7ae8faae7ea7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjMwfHxoYW1idXJndWVyJTIwY2hpZWYlMjBjb3ppbmhhfGVufDB8fDB8fHww"
+            alt="Nossa Cozinha">
+        <article>
+            <h2>Nossa Historia</h2>
+            <p>Desde de 2020, a Burguer House Dev tem se dedicado a oferecer os melhores hambúrgueres artesanais da
+                cidade, combinando ingredientes frescos e um atendimento excepcional para garantir a satisfação de
+                nossos clientes.</p>
+
+            <ul>
+                <li>🥩<strong>Carne Fresca</strong> - 100% Bovina Selecionada</li>
+                <li>🚀<strong>Entrega Rápida</strong> - Garantimos que seu pedido chegue quente e no tempo certo</li>
+                <li>💳<strong>Atendimento Personalizado</strong> - Estamos aqui para tornar sua experiência única</li>
+            </ul>
+            <br>
+            <p class="connect">Conheça outras das nossas unidades e filiais</p>
+            <button onclick="openPopup()" class="btn btn-outline">Nossas Lojas</button>
+        </article>
+    </section>
+
+    <section id="cta" class="cta">
+        <h2>Bateu a Fome?</h2>
+        <p>Peça agora mesmo o seu hambúrguer favorito e aproveite uma explosão de sabores!</p>
+        <a href="https://wa.me/55.11999999?text=Olá! Gostaria de Pedir" class="btn btn-light">📲 Pedir pelo WhatsApp</a>
+    </section>
+
+    <footer id="contato">
+        <section>
+            <h3>🍔Dev Burguer House</h3>
+            <p>O melhor hambúrguer artesanal da cidade, feito com paixão e ingredientes frescos.</p>
+        </section>
+
+        <section>
+            <h4>Horário de Funcionamento</h4>
+            <p>Segunda a Sexta: 11h - 22h</p>
+            <p>Sábado e Domingo: 12h - 23h</p>
+        </section>
+
+        <section>
+            <h4>Contato</h4>
+            <p>Telefone: (11) 99999-9999 📍 Rua dos Hamburgueres, 123</p>
+        </section>
+
+        <section>
+            <h4>Redes Sociais</h4>
+            <a href="">Instagram</a>
+            <a href="">Facebook</a>
+        </section>
+        <div class="copy">
+            <p>© 2025 - DevBurger</p>
+        </div>
+    </footer>
+
+    <!-- Pop-up para Nossas Lojas -->
+    <div class="popup-overlay" id="popup">
+        <div class="popup-content">
+            <button class="close-btn" onclick="closePopup()">×</button>
+            <h2>Nossas Lojas</h2>
+            <div class="site-item">
+                <img src="https://food-jp-dev.vercel.app/src/assets/imgs/logo.svg" alt="Loja Centro">
+                <div class="site-info">
+                    <h3>Japa Dev</h3>
+                    <p>Em mudança de endereço...</p>
+                </div>
+                <a href="https://food-jp-dev.vercel.app/" class="site-button" target="_blank">Ver Site</a>
+            </div>
+            <div class="site-item">
+                <img src="https://images.unsplash.com/photo-1642781454920-5f4635486647?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGNhZiVDMyVBOSUyMGljb258ZW58MHx8MHx8fDA%3D"
+                    alt="Loja Shopping">
+                <div class="site-info">
+                    <h3>Sabor & Aroma</h3>
+                    <p>Rua dos Aromas, 123 - Centro, Cidade Exemplo - SP</p>
+                </div>
+                <a href="https://maps.google.com/?q=Av.+das+Compras+456" class="site-button disabled" target="_blank"
+                    aria-disabled="true" tabindex="-1">Ver no
+                    Mapa</a>
+            </div>
+            <!-- Adicione mais lojas aqui -->
+        </div>
+    </div>
+
+    <script>
+        function openPopup() {
+            document.getElementById('popup').style.display = 'flex';
+        }
+
+        function closePopup() {
+            document.getElementById('popup').style.display = 'none';
+        }
+
+        // Fechar o pop-up ao clicar fora dele
+        window.onclick = function (event) {
+            const popup = document.getElementById('popup');
+            if (event.target === popup) {
+                popup.style.display = 'none';
+            }
+        }
+    </script>
+    <script src="/src/js/scripts.js"></script>
+    <script src="/src/js/alert.js"></script>
+    <script>
+        window.addEventListener('load', () => {
+            showWelcomeAlert('Bem-vindo à Burguer-House! Aproveite nossas ofertas exclusivas. <br><span class="warning-text">**Protótipo de Portfólio (Fictício). Este projeto demonstra os resultados dos meus estudos para fins educacionais e possível freelancing. Interaja à vontade para ver a implementação na prática e entre em contato para mais informações ou propostas de freelancing.**</span> <br><a href="https://www.instagram.com/gabe__fernyh/" target="_blank"><img src="https://food-jp-dev.vercel.app/src/assets/imgs/instagram.svg" alt="Instagram" class="social-icon"> @gabe__fernyh</a> <a href="https://github.com/Gabbfernyh" target="_blank"><img src="https://food-jp-dev.vercel.app/src/assets/imgs/github.svg" alt="GitHub" class="social-icon"> @Gabbfernyh</a></p></span>');
+        });
+    </script>
+</body>
+
+</html>
